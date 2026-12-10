@@ -1,0 +1,6 @@
+<script>window.SGA_DATA = <%- JSON.stringify(datos).replace(/</g, '\\u003c') %>;</script>
+<script src="/js/sga.js"></script>
+<script src="/js/app.js"></script>
+<% (typeof scripts !== 'undefined' ? scripts : []).forEach(function (s) { %><script src="<%= s %>"></script>
+<% }) %></body>
+</html>

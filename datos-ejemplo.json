@@ -1,0 +1,236 @@
+{
+ "alumnos": [
+  {
+   "matricula": "202401042",
+   "apellidos": "García Mendoza",
+   "nombres": "Ana María",
+   "semestre": 4,
+   "grupo": "402",
+   "turno": "Vespertino",
+   "tutor": "María Mendoza Pérez",
+   "telTutor": "427-102-9988",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202501117",
+   "apellidos": "Hernández López",
+   "nombres": "Carlos",
+   "semestre": 2,
+   "grupo": "201",
+   "turno": "Matutino",
+   "tutor": "Rosa López Martínez",
+   "telTutor": "427-118-4520",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202301085",
+   "apellidos": "Ramírez Solís",
+   "nombres": "José Luis",
+   "semestre": 6,
+   "grupo": "605",
+   "turno": "Vespertino",
+   "tutor": "Luis Ramírez Ortega",
+   "telTutor": "427-135-7741",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202501203",
+   "apellidos": "Vázquez Ruiz",
+   "nombres": "Miguel Ángel",
+   "semestre": 2,
+   "grupo": "203",
+   "turno": "Vespertino",
+   "tutor": "Patricia Ruiz Hernández",
+   "telTutor": "427-109-3366",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202401077",
+   "apellidos": "Morales Trejo",
+   "nombres": "Daniela",
+   "semestre": 4,
+   "grupo": "401",
+   "turno": "Matutino",
+   "tutor": "Juan Morales Cruz",
+   "telTutor": "427-122-6609",
+   "estatus": "Irregular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202601015",
+   "apellidos": "Sánchez Olvera",
+   "nombres": "Luis Fernando",
+   "semestre": 1,
+   "grupo": "101",
+   "turno": "Matutino",
+   "tutor": "Gabriela Olvera Ruiz",
+   "telTutor": "427-140-2287",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202601098",
+   "apellidos": "Pérez Jiménez",
+   "nombres": "Valeria",
+   "semestre": 1,
+   "grupo": "103",
+   "turno": "Vespertino",
+   "tutor": "Ricardo Pérez Luna",
+   "telTutor": "427-151-0934",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202301140",
+   "apellidos": "Cruz Bárcenas",
+   "nombres": "Eduardo",
+   "semestre": 6,
+   "grupo": "602",
+   "turno": "Vespertino",
+   "tutor": "Silvia Bárcenas Ortiz",
+   "telTutor": "427-126-5518",
+   "estatus": "Irregular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202401156",
+   "apellidos": "Luna Guerrero",
+   "nombres": "Fernanda",
+   "semestre": 4,
+   "grupo": "403",
+   "turno": "Vespertino",
+   "tutor": "Adriana Guerrero Paz",
+   "telTutor": "427-133-8840",
+   "estatus": "Baja Temporal",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202501066",
+   "apellidos": "Ortiz Rangel",
+   "nombres": "Jorge Armando",
+   "semestre": 2,
+   "grupo": "202",
+   "turno": "Vespertino",
+   "tutor": "Martha Rangel Díaz",
+   "telTutor": "427-117-7705",
+   "estatus": "Irregular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202301019",
+   "apellidos": "Mendoza Flores",
+   "nombres": "Itzel",
+   "semestre": 6,
+   "grupo": "601",
+   "turno": "Matutino",
+   "tutor": "Héctor Mendoza Gil",
+   "telTutor": "427-108-4412",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  },
+  {
+   "matricula": "202601131",
+   "apellidos": "Trejo Camacho",
+   "nombres": "Ángel",
+   "semestre": 1,
+   "grupo": "104",
+   "turno": "Vespertino",
+   "tutor": "Lucía Camacho Vega",
+   "telTutor": "427-144-3391",
+   "estatus": "Regular",
+   "plantel": "10 San Juan del Río"
+  }
+ ],
+ "reportes": [
+  {
+   "folio": "#REP-2026-089",
+   "categoria": "justificante",
+   "matricula": "202401042",
+   "tipo": "Justificante Médico",
+   "motivo": "Incapacidad IMSS (3 días)",
+   "fechaRegistro": "2026-10-06",
+   "datos": {
+    "profesores": "Mtra. Laura Ríos (Matemáticas IV), Mtro. Jorge Ibarra (Física II), Mtra. Sofía Luna (Inglés IV)",
+    "fechaEmision": "2026-10-06",
+    "del": "2026-10-01",
+    "al": "2026-10-03",
+    "horario": "Vespertino 13:00 a 19:00 h",
+    "tipoJustificante": "Médico",
+    "motivos": "Incapacidad IMSS (3 días)",
+    "tutor": "María Mendoza Pérez",
+    "atentamente": "Administrador"
+   }
+  },
+  {
+   "folio": "#REP-2026-090",
+   "categoria": "disciplinario",
+   "matricula": "202501117",
+   "tipo": "Reporte Disciplinario",
+   "motivo": "Retardo recurrente en aula",
+   "fechaRegistro": "2026-10-08",
+   "datos": {
+    "fecha": "2026-10-08",
+    "estudiante": "Hernández López, Carlos",
+    "grupo": "201-M",
+    "faltas": [
+     1
+    ],
+    "sancion": "Amonestación por escrito",
+    "reportadoPor": "Prefectura (turno matutino)",
+    "observaciones": "Retardo recurrente en aula",
+    "compromiso": "Llegar puntual a todas sus clases",
+    "responsable": "Rosa López Martínez"
+   }
+  },
+  {
+   "folio": "#REP-2026-091",
+   "categoria": "justificante",
+   "matricula": "202301085",
+   "tipo": "Justificante Personal",
+   "motivo": "Trámite administrativo familiar",
+   "fechaRegistro": "2026-10-12",
+   "datos": {
+    "profesores": "Mtro. Arturo Medina (Cálculo Integral), Mtra. Paola Rangel (Ecología), Mtro. Hugo Lara (Filosofía)",
+    "fechaEmision": "2026-10-12",
+    "del": "2026-10-09",
+    "al": "2026-10-09",
+    "horario": "Vespertino 13:00 a 19:00 h",
+    "tipoJustificante": "Personal",
+    "motivos": "Trámite administrativo familiar",
+    "tutor": "Luis Ramírez Ortega",
+    "atentamente": "Administrador"
+   }
+  },
+  {
+   "folio": "#REP-2026-093",
+   "categoria": "justificante",
+   "matricula": "202501203",
+   "tipo": "Justificante Deportivo",
+   "motivo": "Torneo Inter-COBAQ Estatal",
+   "fechaRegistro": "2026-10-20",
+   "datos": {
+    "profesores": "Mtro. Óscar Herrera (Matemáticas II), Mtra. Diana Solís (Química II), Mtro. Iván Ponce (Inglés II)",
+    "fechaEmision": "2026-10-20",
+    "del": "2026-10-15",
+    "al": "2026-10-17",
+    "horario": "Vespertino 13:00 a 19:00 h",
+    "tipoJustificante": "Deportivo",
+    "motivos": "Torneo Inter-COBAQ Estatal",
+    "tutor": "Patricia Ruiz Hernández",
+    "atentamente": "Administrador"
+   }
+  }
+ ],
+ "notificaciones": [
+  {
+   "id": 1,
+   "texto": "Se registró el justificante #REP-2026-093 (Vázquez Ruiz, Miguel Ángel).",
+   "fecha": "2026-10-20T10:15:00",
+   "leida": false
+  }
+ ]
+}

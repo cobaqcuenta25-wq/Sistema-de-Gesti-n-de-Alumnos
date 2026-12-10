@@ -1,0 +1,49 @@
+<%- include('../sections/head', { titulo: 'Inicio' }) %>
+  <section id="dashboard">
+    <%- include('../sections/sidebar') %>
+      <div class="main-col">
+        <%- include('../sections/topbar') %>
+          <main class="workspace">
+            <h1>¡Bienvenido!</h1>
+
+            <div class="filters">
+              <div class="filter">
+                <div class="select-wrap"><select id="fPlantel" aria-label="Plantel"></select></div>
+                <span>Plantel</span>
+              </div>
+              <div class="filter">
+                <div class="select-wrap"><select id="fPeriodo" aria-label="Periodo"></select></div>
+                <span>Periodo</span>
+              </div>
+              <div class="filter">
+                <div class="select-wrap"><select id="fGrupo" aria-label="Semestre o grupo"></select></div>
+                <span>SEMESTRE / GRUPO</span>
+              </div>
+            </div>
+
+            <div class="kpis">
+              <article class="kpi k-ok">
+                <h3>Matrícula Total</h3>
+                <div class="val" id="kMatricula">0</div>
+                <div class="meta"><span class="chip">Activo</span><span>Activos en sistema</span></div>
+              </article>
+              <article class="kpi k-warn">
+                <h3>Alumnos Irregulares</h3>
+                <div class="val" id="kIrregulares">0</div>
+                <div class="meta"><span class="chip" id="kPctIrregulares">0%</span><span>del alumnado</span></div>
+              </article>
+              <article class="kpi k-bad">
+                <h3>Índice Reprobación</h3>
+                <div class="val" id="kReprobacion">0%</div>
+                <div class="meta"><span class="chip" id="kVariacion">0%</span><span>vs periodo previo</span></div>
+              </article>
+            </div>
+
+            <section class="chart">
+              <h2>Alumnos reprobados por asignatura</h2>
+              <div class="plot" id="plot"></div>
+            </section>
+          </main>
+      </div>
+  </section>
+  <%- include('../sections/cierre', { scripts: ['/js/estadisticas.js', '/js/inicio.js' ] }) %>

@@ -1,0 +1,48 @@
+<%- include('../sections/head', { titulo: 'Reportes y Justificantes' }) %>
+<section id="dashboard">
+<%- include('../sections/sidebar') %>
+<div class="main-col">
+<%- include('../sections/topbar') %>
+<main class="workspace">
+<h1>Gestión de Reportes y Justificantes</h1>
+<section class="exportar">
+        <button type="button" class="btn-exportar" id="btnExcel">
+          <span class="ico">
+            <svg viewBox="0 0 34 38"><path d="M3 2h20l9 9v25H3z" fill="#fff" stroke="#9aa7b4" stroke-width="1.5"/><path d="M23 2v9h9" fill="#e6ebef" stroke="#9aa7b4" stroke-width="1.5"/><rect x="8" y="2.5" width="12" height="7" rx="1" fill="#21a366"/><text x="14" y="8.2" font-size="5.2" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">XLS</text><g stroke="#3b4a59" stroke-width="1.1" fill="none"><rect x="9" y="17" width="16" height="13"/><path d="M9 21.3h16M9 25.6h16M14.3 17v13M19.6 17v13"/></g></svg>
+          </span>
+          Exportar a Excel
+        </button>
+        <button type="button" class="btn-exportar" id="btnWord"><span class="ico">📘</span>Exportar Word</button>
+        <button type="button" class="btn-exportar" id="btnPDF"><span class="ico">📕</span>Exportar PDF</button>
+      </section>
+
+      <section class="panel-tabla">
+        <div class="buscar-tabla">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#0b3a6e" stroke-linecap="round">
+            <circle cx="24" cy="15" r="11" stroke-width="2.4"/>
+            <path d="M17.5 11.5a7 7 0 0 1 4.5-4" stroke-width="1.8"/>
+            <path d="M15.5 23.5 6 33" stroke-width="4"/>
+          </svg>
+          <input type="search" id="buscarTabla" placeholder="Buscar por matricula..." autocomplete="off" aria-label="Buscar por matrícula o nombre">
+        </div>
+
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Folio</th>
+              <th>Alumno</th>
+              <th>Semestre/Grupo</th>
+              <th>Tipo de Trámite</th>
+              <th>Motivo / Asignatura</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoTabla"></tbody>
+        </table>
+        <p class="contador-tabla" id="contador"></p>
+      </section>
+</main>
+</div>
+</section>
+
+<%- include('../sections/cierre', { scripts: ['/js/documentos.js', '/js/reportes.js'] }) %>

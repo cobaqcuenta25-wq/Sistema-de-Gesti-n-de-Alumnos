@@ -1,0 +1,33 @@
+<%- include('../sections/head', { titulo: 'Iniciar sesión' }) %>
+<section id="login">
+  <div class="login-brand">
+    <img src="/img/logo-cobaq.png" alt="COBAQ" class="logo-cobaq">
+    <h1>Sistema de Gestión Académica</h1>
+  </div>
+
+  <div class="login-form-side">
+    <div class="card">
+      <h2>Iniciar sesión</h2>
+      <p class="sub">Ingresa tus credenciales para acceder al sistema</p>
+
+      <% if (error) { %><p class="error"><%= error %></p><% } %>
+      <form method="post" action="/login">
+        <div class="field">
+          <label for="user">Usuario</label>
+          <input type="text" id="user" name="usuario" required placeholder="Ingresa tu usuario" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="pass">Contraseña</label>
+          <input type="password" id="pass" name="clave" required placeholder="Ingresa tu contraseña" autocomplete="current-password">
+        </div>
+        <div class="row">
+          <label><input type="checkbox"> Recordarme</label>
+          <a href="/recuperar" id="forgot">¿Olvidaste tu contraseña?</a>
+        </div>
+        <button type="submit" class="btn">Ingresar</button>
+      </form>
+    </div>
+  </div>
+</section>
+</body>
+</html>

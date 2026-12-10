@@ -1,0 +1,45 @@
+<%- include('../sections/head', { titulo: 'Recuperación de contraseña' }) %>
+    <section id="login">
+        <div class="login-brand">
+            <img src="/img/logo-cobaq.png" alt="COBAQ" class="logo-cobaq">
+            <h1>Sistema de Gestión Académica</h1>
+        </div>
+
+        <div class="login-form-side">
+            <div class="card">
+                <h2>Recuperación de contraseña</h2>
+
+                <% if (error) { %>
+                    <p class="error">
+                        <%= error %>
+                    </p>
+                    <% } %>
+
+                        <% if (info) { %>
+                            <div class="info">
+                                <p>
+                                    <%= info %>
+                                </p>
+                                <% if (typeof enlace !=='undefined' && enlace) { %>
+                                    <a href="<%= enlace %>" class="enlace-recuperacion">Abrir enlace de recuperación
+                                        →</a>
+                                    <% } %>
+                            </div>
+                            <% } %>
+
+                                <form method="post" action="/recuperar" novalidate>
+                                    <div class="field">
+                                        <label for="correo">Correo electrónico</label>
+                                        <input type="email" id="correo" name="correo"
+                                            value="<%= typeof correoValor !== 'undefined' ? correoValor : '' %>"
+                                            required placeholder="Ingresa tu correo" autocomplete="email">
+                                    </div>
+                                    <button type="submit" class="btn">Solicitar recuperación</button>
+                                    <p class="ayuda"><a href="/">← Volver a iniciar sesión</a></p>
+                                </form>
+            </div>
+        </div>
+    </section>
+    </body>
+
+    </html>

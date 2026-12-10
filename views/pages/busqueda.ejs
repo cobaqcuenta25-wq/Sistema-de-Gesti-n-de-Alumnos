@@ -1,0 +1,190 @@
+<%- include('../sections/head', { titulo: 'Centro de búsqueda' }) %>
+<section id="dashboard">
+<%- include('../sections/sidebar') %>
+<div class="main-col">
+<%- include('../sections/topbar') %>
+<main class="workspace">
+<h1>Centro de búsqueda</h1>
+<form class="buscador" id="formBuscar" autocomplete="off">
+        <div class="buscador__caja">
+          <label for="inputMatricula">Matricula del estudiante</label>
+          <input type="text" id="inputMatricula" inputmode="numeric" maxlength="9" list="listaMatriculas" placeholder="">
+          <datalist id="listaMatriculas"></datalist>
+        </div>
+        <button type="submit" class="btn-lupa" aria-label="Buscar alumno">
+          <svg viewBox="0 0 72 72" fill="none" stroke="#0b3a6e" stroke-linecap="round">
+            <circle cx="43" cy="29" r="23" stroke-width="4.5"/>
+            <path d="M30 22a15 15 0 0 1 9-8" stroke-width="3"/>
+            <path d="M26 46 9 63" stroke-width="9"/>
+          </svg>
+        </button>
+      </form>
+
+      <section class="ficha" id="ficha"></section>
+
+      <section class="acciones">
+        <article class="accion accion--justificante">
+          <div class="accion__texto">
+            <h3 class="accion__titulo">Crear Justificante Escolar</h3>
+            <p class="accion__desc">Inasistencias por salud, citas médicas, trámites personales o comisión deportiva.</p>
+          </div>
+          <button type="button" class="accion__btn" id="btnAbrirJustificante">+ Abrir Formulario de Justificante</button>
+        </article>
+
+        <article class="accion accion--sancion">
+          <div class="accion__texto">
+            <h3 class="accion__titulo">Registrar Reporte Disciplinario</h3>
+            <p class="accion__desc">Infracciones al Reglamento General de Disciplina (Artículos 24 y 29).</p>
+          </div>
+          <button type="button" class="accion__btn" id="btnAbrirSancion">🚨 Abrir Formulario de Sanción</button>
+        </article>
+      </section>
+</main>
+</div>
+</section>
+<div class="velo oculto" id="velo"></div>
+
+  <form class="modal modal--justificante oculto" id="modalJustificante" novalidate role="dialog" aria-modal="true" aria-labelledby="tituloJust">
+    <div class="modal__cabecera" id="tituloJust">📄 EMISIÓN DE JUSTIFICANTE ESCOLAR - PLANTEL 10 "SAN JUAN DEL RÍO"</div>
+    <div class="modal__vinculo">
+      <span><b>Alumno Vinculado</b>: <span class="txtVinculo"></span></span>
+      <span class="verificado">✓ Datos Verificados</span>
+    </div>
+
+    <div class="modal__cuerpo">
+      <div class="rejilla-2">
+        <div class="campo">
+          <label for="jProfesores">Profesores del Grupo:</label>
+          <input type="text" class="control" id="jProfesores" required>
+        </div>
+        <div class="campo">
+          <label for="jFecha">Fecha de Emisión:</label>
+          <input type="date" class="control" id="jFecha" required>
+        </div>
+      </div>
+
+      <div class="rejilla-2">
+        <div class="campo campo--sangria">
+          <label>Periodo de Inasistencia (Del / Al):</label>
+          <div class="periodo" id="jPeriodo">
+            <input type="date" id="jDel" aria-label="Del">
+            <span>al</span>
+            <input type="date" id="jAl" aria-label="Al">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="jHorario">Horario Afectado:</label>
+          <input type="text" class="control" id="jHorario" required placeholder="">
+        </div>
+      </div>
+
+      <div class="campo">
+        <div class="etiqueta-con-tipo">
+          <label for="jMotivos">Motivos de la Inasistencia:</label>
+          <select id="jTipo" aria-label="Tipo de justificante">
+            <option value="Médico">Tipo: Médico</option>
+            <option value="Personal">Tipo: Personal</option>
+            <option value="Deportivo">Tipo: Deportivo</option>
+            <option value="Comisión">Tipo: Comisión</option>
+          </select>
+        </div>
+        <textarea class="control" id="jMotivos" required></textarea>
+      </div>
+
+      <p class="estatuto">Estatuto Académico: Lo anterior para que no le sean acumuladas las faltas, según lo dispuesto en el Estatuto Académico de Inscripciones, Reinscripciones y Evaluación del Sistema Escolar. El estudiante deberá entregar los trabajos y tareas correspondientes y presentar el examen que hiciera falta.</p>
+
+      <div class="rejilla-2">
+        <div class="campo campo--sangria">
+          <label for="jTutor">Nombre del Responsable / Tutor:</label>
+          <input type="text" class="control" id="jTutor" required>
+        </div>
+        <div class="campo atentamente">
+          <label for="jAtentamente">ATENTAMENTE</label>
+          <input type="text" class="control" id="jAtentamente" required>
+        </div>
+      </div>
+
+      <div class="modal__botones">
+        <button type="button" class="btn btn--cancelar" data-cerrar>Cancelar</button>
+        <button type="button" class="btn btn--previa" id="jPrevia">👁️ Vista Previa PDF</button>
+        <button type="submit" class="btn btn--guardar" id="jGuardar">Guardar y Autorizar Justificante</button>
+      </div>
+    </div>
+  </form>
+
+  <form class="modal modal--sancion oculto" id="modalSancion" novalidate role="dialog" aria-modal="true" aria-labelledby="tituloSan">
+    <div class="modal__cabecera" id="tituloSan">⚠️ <span id="tituloSancionTxt">REGISTRO DE REPORTE DE SANCIÓN DISCIPLINARIA - PLANTEL 10</span></div>
+    <div class="modal__vinculo">
+      <span><b>Alumno Vinculado</b>: <span class="txtVinculo"></span></span>
+      <span class="verificado">✓ Datos Verificados</span>
+    </div>
+
+    <div class="modal__cuerpo">
+      <div class="fila-fecha">
+        <label for="sFecha">Fecha:</label>
+        <input type="date" class="control" id="sFecha" required>
+      </div>
+
+      <p class="reglamento">Con base en el Reglamento General de Disciplina Escolar del Colegio de Bachilleres del Estado de Querétaro, de acuerdo a los Artículos 24 y 29 y una vez habiendo escuchado al o a los involucrados se sanciona de la</p>
+
+      <div class="fila-alumno">
+        <span class="siguiente">siguiente manera al:</span>
+        <div class="campo">
+          <label for="sEstudiante">Estudiante:</label>
+          <input type="text" class="control" id="sEstudiante" required>
+        </div>
+        <div class="campo campo--grupo">
+          <label for="sGrupo">Grupo:</label>
+          <input type="text" class="control" id="sGrupo" required>
+        </div>
+      </div>
+
+      <p class="titulo-catalogo">Catálogo de Faltas (Seleccione las aplicables según Arts. 24 y 29):</p>
+      <div class="catalogo" id="catalogoFaltas">
+        <div class="catalogo__col" id="colFaltas1"></div>
+        <div class="catalogo__col" id="colFaltas2"></div>
+      </div>
+
+      <div class="rejilla-2">
+        <div class="campo">
+          <label for="sSancion">Sanción Aplicada:</label>
+          <input type="text" class="control" id="sSancion" list="listaSanciones" required>
+          <datalist id="listaSanciones">
+            <option value="Amonestación verbal">
+            <option value="Amonestación por escrito">
+            <option value="Citatorio al padre, madre o tutor">
+            <option value="Trabajo comunitario dentro del plantel">
+            <option value="Suspensión de 1 día">
+            <option value="Suspensión de 3 días">
+          </datalist>
+        </div>
+        <div class="campo">
+          <label for="sReportado">Reportado Por:</label>
+          <input type="text" class="control" id="sReportado" required>
+        </div>
+      </div>
+
+      <div class="rejilla-2">
+        <div class="campo">
+          <label for="sObservaciones">Observaciones:</label>
+          <input type="text" class="control" id="sObservaciones">
+        </div>
+        <div class="campo">
+          <label for="sCompromiso">Compromiso del Estudiante:</label>
+          <input type="text" class="control" id="sCompromiso">
+        </div>
+      </div>
+
+      <div class="campo campo--firma">
+        <label for="sResponsable">Nombre y firma del Responsable del alumno</label>
+        <input type="text" class="control" id="sResponsable">
+      </div>
+
+      <div class="modal__botones">
+        <button type="button" class="btn btn--cancelar-rojo" data-cerrar>Cancelar</button>
+        <button type="button" class="btn btn--previa-rojo" id="sPrevia">👁️ Vista Previa PDF</button>
+        <button type="submit" class="btn btn--registrar" id="sRegistrar">🚨 Registrar Sanción y Notificar Tutor</button>
+      </div>
+    </div>
+  </form>
+<%- include('../sections/cierre', { scripts: ['/js/documentos.js', '/js/busqueda.js'] }) %>

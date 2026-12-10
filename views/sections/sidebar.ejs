@@ -1,0 +1,26 @@
+<aside class="sidebar">
+    <div class="side-top">
+      <img src="/img/logo-cobaq.png" alt="COBAQ" class="logo-cobaq">
+      <span>Sistema de Gestión Académica</span>
+    </div>
+
+    <ul class="menu" id="menu">
+      <li><a href="/inicio" class="<%= pagina === 'inicio' ? 'active' : '' %>">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>
+        <span>Inicio</span></a></li>
+      <li><a href="/busqueda" class="<%= pagina === 'busqueda' ? 'active' : '' %>">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <span>Centro de búsqueda</span></a></li>
+      <li><a href="/reportes" class="<%= pagina === 'reportes' ? 'active' : '' %>">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+        <span>Gestión de Reportes y Justificantes</span></a></li>
+    </ul>
+
+    <div class="profile" id="perfil" role="button" tabindex="0" aria-haspopup="true">
+      <div class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+      <div><b><%= u.nombre %></b><small><%= u.correo %></small></div>
+      <nav class="perfil-menu hidden" id="perfilMenu">
+        <a href="/salir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg><span>Cerrar sesión</span></a>
+      </nav>
+    </div>
+  </aside>
